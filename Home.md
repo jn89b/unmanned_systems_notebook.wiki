@@ -15,8 +15,10 @@ git clone https://github.com/jn89b/unmanned_systems_notebook.git
 Once you have downloaded Anaconda, you can boot up anaconda navigator or open up Jupyter Notebooks and open up the file directory where you downloaded this repo. 
 ![](https://github.com/jn89b/unmanned_systems_notebook/blob/main/unmanned_systems_notebooks/images/wiki/jupyter_nav.PNG)
 
+![](https://github.com/jn89b/unmanned_systems_notebook/blob/main/unmanned_systems_notebooks/images/wiki/jupyter_tutorial.PNG)
+
+
+
 If you just want to see what the overview of the notebook you can just click on the github repo and navigate to the respective link such as:
 https://github.com/jn89b/unmanned_systems_notebook/blob/main/unmanned_systems_notebooks/week_1/Python%20Introduction%20Week%201%20.ipynb
-
-![](https://github.com/jn89b/unmanned_systems_notebook/blob/main/unmanned_systems_notebooks/images/wiki/jupyter_tutorial.PNG)
 
