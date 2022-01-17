@@ -5,5 +5,10 @@ In this repo there are some jupyter notebooks to help out students on basic codi
 using Object Oriented Programming as well as best practices. 
 
 ## How to use this Repo 
-In order to use this repo you need to first download Anaconda, please refer to this link and click on your respective Operating System to download Anaconda:
+To interact with this repo you need to first download Anaconda and open up Jupyter Notebooks, please refer to this link and click on your respective Operating System to download Anaconda:
 https://docs.anaconda.com/anaconda/install/
+
+Once that is done download this github repository manually or you can use the terminal command below to download this repo
+```
+git clone https://github.com/jn89b/unmanned_systems_notebook.git
+```
