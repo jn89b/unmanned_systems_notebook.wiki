@@ -5,3 +5,5 @@ In this repo there are some jupyter notebooks to help out students on basic codi
 using Object Oriented Programming as well as best practices. 
 
 ## How to use this Repo 
+In order to use this repo you need to first download Anaconda, please refer to this link and click on your respective Operating System to download Anaconda:
+https://docs.anaconda.com/anaconda/install/
