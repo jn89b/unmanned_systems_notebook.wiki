@@ -12,6 +12,7 @@ Once that is done download this github repository manually or you can use the te
 ```
 git clone https://github.com/jn89b/unmanned_systems_notebook.git
 ```
-Once you have downloaded Anaconda, you can boot up anaconda navigator or open up Jupyter Notebooks and open up the file directory where you downloaded this repo. It will give you this: 
+Once you have downloaded Anaconda, you can boot up anaconda navigator or open up Jupyter Notebooks and open up the file directory where you downloaded this repo. 
+![](https://github.com/jn89b/unmanned_systems_notebook/blob/main/unmanned_systems_notebooks/images/wiki/jupyter_nav.PNG)
 ![](https://github.com/jn89b/unmanned_systems_notebook/blob/main/unmanned_systems_notebooks/images/wiki/jupyter_tutorial.PNG)
 
